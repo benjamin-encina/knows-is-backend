@@ -57,7 +57,7 @@ docs/contrato-api.md          acuerdo con el frontend: endpoints, JSON, permisos
 
 ## Cómo agregar una funcionalidad
 
-1. Revisa en `docs/contrato-api.md` cómo debe ser el endpoint (si hay que cambiarlo, avisa al equipo antes).
+1. Revisa en `docs/contrato-api.md` cómo debe ser el endpoint.
 2. `model/`: la entidad JPA con los mismos nombres de columna de la migración.
 3. `repository/`: una interfaz que extienda `JpaRepository`.
 4. `dto/`: records de entrada (con `@NotBlank`, `@Min`...) y de salida.
